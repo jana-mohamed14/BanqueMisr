@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Banque Misr</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="forgot">Forgot username / password?</string>
+    <string name="login">Login</string>
+    <string name="need_help">Need help?</string>
+    <string name="contact_us"> Contact Us</string>
+    <string name="products">our Products</string>
+    <string name="exchange">Exchange\nrate</string>
+    <string name="security">Security tips</string>
+    <string name="nearest">Nearest branch / ATM</string>
+</resources>
